@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  --navy: #0A1628;
+  --deep-blue: #0F2341;
+  --blue: #1B4F8A;
+  --accent: #00B4D8;
+  --teal: #0891B2;
+  --white: #FFFFFF;
+  --off: #F7F9FC;
+  --light: #E8EDF3;
+  --mid: #94A3B8;
+  --dark: #475569;
+  --text: #1E293B;
+  --purple: #6366F1;
+  --green: #059669;
+  --amber: #D97706;
+  --red: #DC2626;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--white); overflow-x: hidden; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
